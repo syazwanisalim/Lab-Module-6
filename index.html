@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Quiz Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>JavaScript Quiz Application</h1>
+        <p>Test your knowledge by answering the following questions!</p>
+    </header>
+
+    <main>
+        <div id="quiz-container">
+
+            <div id="timer">Time Left: <span id="time">10</span>s</div>
+
+            <div id="question-section">
+                <h2 id="question-text">Question text here</h2>
+
+                <div id="options-container">
+                    <!-- Options inserted dynamically -->
+                </div>
+            </div>
+
+            <div id="feedback"></div>
+
+            <button id="next-btn" onclick="nextQuestion()">Next</button>
+
+        </div>
+
+        <div id="result-section" class="hidden">
+            <h2>Your Final Score</h2>
+            <p id="final-score"></p>
+            <button onclick="startQuiz()">Play Again</button>
+        </div>
+    </main>
+
+    <footer>
+        <p>Quiz Application - Lab Exercise 6</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
